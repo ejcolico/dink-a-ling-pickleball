@@ -1,0 +1,121 @@
+/* Dink-a-Ling – "Sunrise" light palette
+   A small file on top of Bootstrap 5.2.3 (same idea as the custom CSS in our labs).
+   Bootstrap still does the layout; this file only adds our brand colors and the logo font.
+   No animations or transitions here. */
+
+/* ---------- Page ---------- */
+body {
+    background-color: #FFFDF9;   /* warm off-white page background */
+    color: #2E3440;              /* dark slate text */
+}
+
+/* Brand logo font (Fredoka is loaded from Google Fonts in header.php) */
+.brand-logo {
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+}
+
+/* ---------- Backgrounds ---------- */
+.bg-sky {
+    background-color: #75BDE0;   /* sky blue: navbar, footer */
+}
+.bg-cream {
+    background-color: #F8D49B;   /* warm cream gold: accents */
+}
+.bg-peach {
+    background-color: #F8BC9B;   /* soft peach: panels */
+}
+.bg-coral {
+    background-color: #F89B9B;   /* coral pink */
+}
+.bg-sunrise {
+    background-color: #FFF3DF;   /* very light cream for big sections like the hero */
+}
+
+/* Every card header is soft peach */
+.card-header {
+    background-color: #F8BC9B;
+}
+
+/* ---------- Text and borders ---------- */
+.text-slate {
+    color: #2E3440;
+}
+.border-sky {
+    border-color: #75BDE0 !important;
+}
+.border-cream {
+    border-color: #F8D49B !important;
+}
+.border-coral {
+    border-color: #F89B9B !important;
+}
+
+/* ---------- Badges (same idea as Bootstrap's text-bg-*: background + readable text) ---------- */
+.text-bg-sky {
+    background-color: #75BDE0 !important;
+    color: #2E3440 !important;
+}
+.text-bg-cream {
+    background-color: #F8D49B !important;
+    color: #2E3440 !important;
+}
+.text-bg-peach {
+    background-color: #F8BC9B !important;
+    color: #2E3440 !important;
+}
+.text-bg-coral {
+    background-color: #F89B9B !important;
+    color: #2E3440 !important;
+}
+
+/* ---------- Buttons ----------
+   Bootstrap 5.2 buttons read their colors from --bs-btn-* variables,
+   so a new button color only needs new values for those variables. */
+.btn-sky {
+    --bs-btn-color: #2E3440;
+    --bs-btn-bg: #75BDE0;
+    --bs-btn-border-color: #75BDE0;
+    --bs-btn-hover-color: #2E3440;
+    --bs-btn-hover-bg: #5FB0D8;
+    --bs-btn-hover-border-color: #5FB0D8;
+    --bs-btn-active-color: #2E3440;
+    --bs-btn-active-bg: #4FA4CF;
+    --bs-btn-active-border-color: #4FA4CF;
+    --bs-btn-disabled-color: #2E3440;
+    --bs-btn-disabled-bg: #75BDE0;
+    --bs-btn-disabled-border-color: #75BDE0;
+}
+
+/* Outline version: used for the hour buttons on the booking page.
+   A checked hour (btn-check) uses the "active" colors, so it turns solid sky blue. */
+.btn-outline-sky {
+    --bs-btn-color: #2E3440;
+    --bs-btn-bg: #FFFFFF;
+    --bs-btn-border-color: #75BDE0;
+    --bs-btn-hover-color: #2E3440;
+    --bs-btn-hover-bg: #E3F2FA;
+    --bs-btn-hover-border-color: #75BDE0;
+    --bs-btn-active-color: #2E3440;
+    --bs-btn-active-bg: #75BDE0;
+    --bs-btn-active-border-color: #4FA4CF;
+    --bs-btn-disabled-color: #6C757D;
+    --bs-btn-disabled-bg: #F1F3F5;
+    --bs-btn-disabled-border-color: #DEE2E6;
+}
+
+/* Coral call-to-action buttons (Book, Join, Register) */
+.btn-coral {
+    --bs-btn-color: #2E3440;
+    --bs-btn-bg: #F89B9B;
+    --bs-btn-border-color: #F89B9B;
+    --bs-btn-hover-color: #2E3440;
+    --bs-btn-hover-bg: #F68585;
+    --bs-btn-hover-border-color: #F68585;
+    --bs-btn-active-color: #2E3440;
+    --bs-btn-active-bg: #F47070;
+    --bs-btn-active-border-color: #F47070;
+    --bs-btn-disabled-color: #2E3440;
+    --bs-btn-disabled-bg: #F89B9B;
+    --bs-btn-disabled-border-color: #F89B9B;
+}
